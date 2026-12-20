@@ -286,7 +286,7 @@ export const navLinks = [
 ]
 
 export const socialLinks = [
-  { href: "tel:972559397665", label: "WhatsApp", icon: "phone" },
+  { href: "tel:972532282315", label: "WhatsApp", icon: "phone" },
   { href: "https://www.facebook.com/profile.php?id=61585132421816", label: "Facebook", icon: "facebook" },
   { href: "https://www.tiktok.com/@shvil.habikaa", label: "TikTok", icon: "tiktok" },
   { href: "https://www.instagram.com/shvil.habikaa", label: "Instagram", icon: "instagram" },

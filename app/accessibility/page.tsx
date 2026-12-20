@@ -10,7 +10,7 @@ export const metadata = {
  * משפטית, ומומלץ שבדיקת נגישות מקצועית תאשר אותה לפני פרסום.
  */
 const ACCESSIBILITY_CONTACT_NAME = "יונתן"
-const ACCESSIBILITY_CONTACT_PHONE = "054-2919409"
+const ACCESSIBILITY_CONTACT_PHONE = "053-2282315"
 const ACCESSIBILITY_CONTACT_EMAIL = "info@shvilhabika.org"
 const LAST_UPDATED = "28 ביולי 2026"
 

@@ -51,9 +51,9 @@ export function Footer() {
               {/* Icon-only links: aria-label supplies the accessible name, and
                   the icons are hidden so it isn't doubled up. */}
               <a
-                href="tel:972559397665"
+                href="tel:972532282315"
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-background/10 hover:bg-background/20 transition-colors"
-                aria-label="התקשרו אלינו: 055-9397665"
+                aria-label="התקשרו אלינו: 053-2282315"
               >
                 <Phone className="h-5 w-5" aria-hidden="true" />
               </a>
